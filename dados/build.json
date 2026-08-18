@@ -24,11 +24,11 @@
   "identidade_visual": {
     "logos": [
       { "tipo": "wordmark", "descricao": "logo principal, ícone de gota+telhado + texto Wagsly",
-        "prompt": "CONTEXTO: identidade visual de e-commerce de pet care premium, wordmark tipográfico para marca de abrigos externos para gatos de rua/comunitários.\n\nA MARCA: Wagsly é funcional e direta. Ícone de gota d'água combinada com telhado de casinha antes do texto \"Wagsly\", peso semibold, cantos levemente arredondados.\n\nESTILO: paleta musgo profundo #2E6E5E + azul água #4A9FB8 no ícone. Sans-serif humanista, sem serifas, sem gradiente pesado.\n\nFORMATO: fundo transparente, 2000px de largura, sem tagline." },
+        "prompt": "CONTEXT: premium pet care e-commerce brand identity, typographic wordmark for a brand of outdoor shelters for stray/community cats.\n\nTHE BRAND: Wagsly is functional and direct. A water droplet icon combined with a little house roof precedes the text \"Wagsly\", semibold weight, slightly rounded corners.\n\nSTYLE: deep moss green #2E6E5E + water blue #4A9FB8 palette in the icon. Humanist sans-serif, no serifs, no heavy gradient.\n\nFORMAT: transparent background, 2000px wide, no tagline." },
       { "tipo": "icone_perfil", "descricao": "ícone quadrado pra foto de perfil, legível a 64px",
-        "prompt": "CONTEXTO: ícone de marca, foto de perfil de rede social.\n\nREFERÊNCIA: o símbolo (gota+telhado) do wordmark, isolado.\n\nESTILO: símbolo branco #F4EFE4 sobre fundo sólido musgo #2E6E5E, formas simples e ousadas.\n\nFORMATO: 1:1, 512x512px, fundo sólido." },
+        "prompt": "CONTEXT: brand icon, social media profile photo.\n\nREFERENCE: the symbol (droplet+roof) from the wordmark, isolated.\n\nSTYLE: white symbol #F4EFE4 over a solid moss green background #2E6E5E, simple and bold shapes.\n\nFORMAT: 1:1, 512x512px, solid background." },
       { "tipo": "capa_facebook", "descricao": "capa da fan page, wordmark + quintal desfocado ao fundo",
-        "prompt": "CONTEXTO: capa de página do Facebook, e-commerce de pet care, clima de quintal em tarde de verão.\n\nREFERÊNCIA: o wordmark, posicionado no terço esquerdo.\n\nA CENA: ao fundo desfocado, abrigo de gato num quintal gramado, luz dourada de fim de tarde.\n\nMUNDO DA MARCA: musgo profundo + areia clara, azul água como detalhe pontual.\n\nFORMATO: 1640x624px, wordmark longe da borda inferior esquerda (avatar circular do Facebook)." }
+        "prompt": "CONTEXT: Facebook page cover, pet care e-commerce, summer backyard afternoon mood.\n\nREFERENCE: the wordmark, positioned in the left third.\n\nTHE SCENE: blurred background, cat shelter on a grassy backyard, golden late-afternoon light.\n\nBRAND WORLD: deep moss green + light sand, water blue as an accent detail.\n\nFORMAT: 1640x624px, wordmark away from the bottom-left corner (Facebook's circular avatar)." }
     ]
   },
   "imagens_pdp": {
