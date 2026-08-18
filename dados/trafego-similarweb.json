@@ -83,5 +83,43 @@
   "status": "OK",
   "print": "prints/sw-cattasaurus_com.jpg",
   "dominio": "cattasaurus.com"
+ },
+ "aivituvin.com": {
+  "visitas": "60K",
+  "rankGlobal": "583,848",
+  "rankPais": "134,489",
+  "rankCategoria": "740",
+  "bounce": "54.41%",
+  "pagesPerVisit": "1.98",
+  "duracao": "00:00:55",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "85.83%"
+   },
+   {
+    "pais": "Vietnam",
+    "pct": "4.21%"
+   },
+   {
+    "pais": "United Kingdom",
+    "pct": "3%"
+   },
+   {
+    "pais": "India",
+    "pct": "2.8%"
+   },
+   {
+    "pais": "Philippines",
+    "pct": "2.15%"
+   },
+   {
+    "pais": "Others",
+    "pct": "2.01%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-aivituvin_com.jpg",
+  "dominio": "aivituvin.com"
  }
 }

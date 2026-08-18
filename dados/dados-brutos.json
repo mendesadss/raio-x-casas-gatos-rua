@@ -1,7 +1,12 @@
 {
   "clawsable.com": {
     "nome": "Clawsable",
-    "anuncios_ativos": { "US": 11, "CA": 10, "GB": 0 },
+    "page_id": "107641419092998",
+    "anuncios_ativos": 9,
+    "historico_total": 53,
+    "sobrevivencia": 0.17,
+    "criativos_unicos": 24,
+    "duplicacao": 2.2,
     "wayback_primeira_captura": "2018-08-08",
     "primeiro_produto_casa": "2023-09-05",
     "tranco": "sem ranking",
@@ -16,11 +21,45 @@
     "google_ads_transparency": { "anuncia": true, "anuncios": 35 },
     "tech_stack": ["judge.me", "bold", "clarity", "gtag", "pinterest_pixel", "tiktok_pixel"],
     "socials": ["instagram", "tiktok", "facebook", "pinterest", "youtube"],
-    "criativo_campeao_dias": 133,
+    "criativo_campeao_dias": 298,
     "modelo": "dropship_de_marca",
     "veredito": "MODELAR",
     "nivel_scorecard": 7,
     "defensabilidade": "CONSTRUIVEL"
+  },
+  "aivituvin.com": {
+    "nome": "Aivituvin",
+    "anuncios_ativos_meta": 6,
+    "anuncios_ativos_google": 300,
+    "wayback_primeira_captura": "2020-07-22",
+    "primeiro_produto_gato": "2024-09-12",
+    "tranco_ultimo": 583848,
+    "trafego": { "visitas": "60K", "visitas_exatas": 60000, "snapshot": "2026-08", "bounce": 0.5441, "paises": { "US": 0.8583, "VN": 0.0421, "GB": 0.03, "IN": 0.028, "PH": 0.0215 } },
+    "catalogo": { "total_produtos": 250, "produtos_gato": 86, "outdoor_feral_especifico": 59, "aquecidos_isolados": 47, "refrescantes_verao": 0, "ticket_min": 59.99, "ticket_max": 599.99, "ticket_mediana": 179.98 },
+    "reviews": { "verificado_amostra": 141, "amostra_produtos": 12, "pedidos_estimados_min": 4700, "pedidos_estimados_max": 14100 },
+    "google_ads_transparency": { "anuncia": true, "anuncios": 300 },
+    "tech_stack": ["loox", "vitals", "recharge", "tiktok_pixel", "snap_pixel", "clarity", "gtm"],
+    "socials": ["instagram", "tiktok", "facebook", "youtube"],
+    "modelo": "dropship_de_marca",
+    "veredito": "MODELAR",
+    "nivel_scorecard": 6,
+    "defensabilidade": "CONSTRUIVEL"
+  },
+  "petsfit.com": {
+    "nome": "Petsfit",
+    "wayback_primeira_captura": "2006-07-03",
+    "tranco_ultimo": 4212816,
+    "tranco_tendencia": "piorando (semana de coleta)",
+    "catalogo": { "produtos_casa_gato": 16, "aquecidos": 3, "refrescantes_verao": 0, "ticket_min": 39.99, "ticket_max": 289.99 },
+    "google_ads_transparency": { "anuncia": false, "anuncios": 0 },
+    "anuncios_ativos_meta": "nao obtido (busca retornou erro)",
+    "veredito": "referencia_de_mercado_nao_qualificada",
+    "nota": "achado via WebSearch/Amazon, nao via Ad Library; sem prova de midia paga robusta nesta pesquisa"
+  },
+  "_outras_marcas_amazon": {
+    "gdlf": "wood outdoor cat house com ventilacao total pro calor; termo 'gdlf outdoor cat house' em +250% no Google Trends (breakout)",
+    "texsens": "outdoor cat house com mesh door curtain e cooling pad pro verao",
+    "nota": "achadas via WebSearch, nao checadas a fundo (catalogo/trafego/reviews) por tempo"
   },
   "cattasaurus.com": {
     "nome": "Cattasaurus",

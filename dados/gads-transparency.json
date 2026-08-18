@@ -1,23 +1,15 @@
 {
- "clawsable.com": {
-  "anuncia": true,
-  "contagem": 35,
-  "status": "consultado",
-  "criativos_com_data_visivel": 0,
-  "url": "https://adstransparency.google.com/?region=anywhere&domain=clawsable.com"
- },
- "cattasaurus.com": {
+ "aivituvin.com": {
   "anuncia": true,
   "contagem": 300,
   "status": "consultado",
   "criativos_com_data_visivel": 0,
-  "url": "https://adstransparency.google.com/?region=anywhere&domain=cattasaurus.com"
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=aivituvin.com"
  },
- "wagsly.uk": {
-  "anuncia": true,
-  "contagem": 2,
-  "status": "consultado",
-  "criativos_com_data_visivel": 0,
-  "url": "https://adstransparency.google.com/?region=anywhere&domain=wagsly.uk"
+ "petsfit.com": {
+  "anuncia": false,
+  "contagem": 0,
+  "status": "sem anúncio encontrado no Google Ads (0 resultado, confirmado pelo contador da própria página)",
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=petsfit.com"
  }
 }

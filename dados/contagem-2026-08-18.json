@@ -1,27 +1,13 @@
 {
- "geradoEm": "2026-08-18T12:04:20.035Z",
+ "geradoEm": "2026-08-18T13:14:11.364Z",
  "escopo": "país a país, somente status \"active\"",
  "fonte": "Biblioteca pública (raspagem)",
  "linhas": [
   {
-   "termo": "Cattasaurus",
+   "termo": "Petsfit",
    "pais": "US",
-   "total": 610,
+   "total": null,
    "escopo": "US/active",
-   "fonte": "Biblioteca pública (raspagem)"
-  },
-  {
-   "termo": "Cattasaurus",
-   "pais": "GB",
-   "total": 0,
-   "escopo": "GB/active",
-   "fonte": "Biblioteca pública (raspagem)"
-  },
-  {
-   "termo": "Cattasaurus",
-   "pais": "CA",
-   "total": 88,
-   "escopo": "CA/active",
    "fonte": "Biblioteca pública (raspagem)"
   }
  ],

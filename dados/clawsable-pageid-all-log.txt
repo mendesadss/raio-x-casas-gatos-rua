@@ -1,0 +1,48 @@
+Mineração — 1 tarefa(s) | pais=ALL | status=all | midia=all | max=100/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== pagina: 107641419092998
+     53 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 53   |   marcas: 1
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-13-09.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+   1   299  168   53   SIM  Clawsable  → clawsable.com
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===
+  53/53  adArchiveId
+  53/53  adLibraryUrl
+  53/53  pageId
+  53/53  pageName
+  53/53  pageUrl
+  53/53  pageProfilePictureUrl
+  53/53  pageCategories
+  53/53  pageLikeCount
+  53/53  isActive
+  53/53  startDate
+  53/53  endDate
+  53/53  platforms
+  53/53  bodyText
+  28/53  title
+  53/53  ctaText
+  53/53  ctaType
+  53/53  linkUrl
+  53/53  linkDomain
+  53/53  linkCaption
+  22/53  linkDescription
+  53/53  displayFormat
+  24/53  imageUrls
+  29/53  videoUrls
+  29/53  videoPreviewUrls
+  53/53  categories
+  53/53  containsAiMedia
+   8/53  impressions
+   0/53  spend
+   0/53  currency
+  53/53  gatedType
+  40/53  collationCount
+   2/53  cardsCount

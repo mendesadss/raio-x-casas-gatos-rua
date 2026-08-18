@@ -1,0 +1,74 @@
+Mineração — 5 tarefa(s) | pais=US | status=active | midia=all | max=100/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== busca: cat house for backyard
+    100 anúncios
+
+== busca: ventilated cat shelter
+      0 anúncios
+
+== busca: community cat house
+    100 anúncios
+
+== busca: TNR cat shelter
+      0 anúncios
+
+== busca: outdoor cat house for hot weather
+    100 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 289   |   marcas: 140
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-13-11.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+   1     5  722   78    --   Fallers Katie Giordano  → lemon.untinpa.com
+   2    30   48    6    --   Eternal Romance  → fixbt.com
+   3     6   35    7    --   Newbook  → findedc.com
+   4   171    1    1   SIM  House Sitters America  → housesittersamerica.com
+   5    89    4    4   SIM  Arthritis Support Community  → alevia.com
+   6    42    7    6    --   Nerve Support Community  → alevia.com
+   7     8   10    6    --   Billionaire Daddy  → website.literiess.com
+   8    96    1    1   SIM  AI Art Sellers Collective  → skool.com
+   9    21    6    6    --   Dreame Novel 08-TH  → argbook.com
+  10     1   20    1    --   Yfn Rich Natalie  → lemon.untinpa.com
+  11    81    1    1   SIM  Investor Fuel  → go.investorfuel.com
+  12     5    6    6    --   Dog Lovers Community  → pawsionate.com
+  13    68    1    1   SIM  Lynn Shannon  → amazon.com
+  14    68    1    1   SIM  Leslie prest
+  15    63    1    1   SIM  Jennifer Lee  → facebook.com
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===
+ 289/289  adArchiveId
+ 289/289  adLibraryUrl
+ 289/289  pageId
+ 289/289  pageName
+ 289/289  pageUrl
+ 266/289  pageProfilePictureUrl
+ 289/289  pageCategories
+ 289/289  pageLikeCount
+ 289/289  isActive
+ 289/289  startDate
+ 289/289  endDate
+ 289/289  platforms
+ 289/289  bodyText
+ 271/289  title
+ 286/289  ctaText
+ 286/289  ctaType
+ 274/289  linkUrl
+ 274/289  linkDomain
+ 265/289  linkCaption
+ 212/289  linkDescription
+ 289/289  displayFormat
+ 111/289  imageUrls
+ 180/289  videoUrls
+ 180/289  videoPreviewUrls
+ 289/289  categories
+ 289/289  containsAiMedia
+  22/289  impressions
+   2/289  spend
+   2/289  currency
+ 289/289  gatedType
+ 197/289  collationCount
+  17/289  cardsCount

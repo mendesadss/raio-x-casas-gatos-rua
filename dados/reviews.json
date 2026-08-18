@@ -1,10 +1,89 @@
 {
- "cattasaurus.com": {
-  "dominio": "cattasaurus.com",
-  "produtos": [],
+ "aivituvin.com": {
+  "dominio": "aivituvin.com",
+  "produtos": [
+   {
+    "handle": "aivituvin-air77-outdoor-indoor-bunny-hutch-with-wheels",
+    "reviewCount": 7,
+    "ratingValue": "4.7",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air94-in-hp-2-story-heated-wooden-cat-house",
+    "reviewCount": 11,
+    "ratingValue": "4.6",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air33-in-hp-2-story-outdoor-heated-cat-house",
+    "reviewCount": 15,
+    "ratingValue": "4.5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2-story-rabbit-hutch-with-wheel-air06-c-inner-space-8-32-ft",
+    "reviewCount": 36,
+    "ratingValue": "4.5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "rabbit-hutch-air18-inner-space-14-3-ft",
+    "reviewCount": 33,
+    "ratingValue": "4.7",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air7033-2-story-wooden-cat-house-with-asphalt-roof",
+    "reviewCount": 4,
+    "ratingValue": "4.5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air94-two-tier-wooden-cat-house-with-waterproof-roof",
+    "reviewCount": 3,
+    "ratingValue": "5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air7013-premium-2-story-wooden-rabbit-hutch",
+    "reviewCount": 5,
+    "ratingValue": "4.6",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-two-tier-wooden-cat-cage-air14-1",
+    "reviewCount": 20,
+    "ratingValue": "4.7",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air38-1-5-levels-wooden-chinchilla-ferret-cage",
+    "reviewCount": 4,
+    "ratingValue": "5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air7007-durable-cat-tunnel-with-waterproof-fabric-versatile-rust-proof-and-compatible-with-air37-cat-house",
+    "reviewCount": 1,
+    "ratingValue": "5",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "aivituvin-air19-x-chew-resistant-metal-frame-rabbit-hutch-wheels-for-easy-movement",
+    "reviewCount": 2,
+    "ratingValue": "5.0",
+    "fonte": "schema.org"
+   }
+  ],
   "declarado_home": null,
   "apps_review": [
-   "stamped"
-  ]
+   "loox"
+  ],
+  "pedidos_estimados": {
+   "base_reviews": 141,
+   "fonte_base": "soma de 12 produtos amostrados (piso, nao total)",
+   "a_3pct": 4700,
+   "a_1pct": 14100
+  }
  }
 }

@@ -46,7 +46,9 @@
       { "posicao": 5, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "foldable-portable-cat-shelter", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
       { "posicao": 6, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "cooling-mat-for-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
       { "posicao": 7, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "elevated-outdoor-pet-water-bowl", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
-      { "posicao": 8, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "elevated-base-for-outdoor-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null }
+      { "posicao": 8, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "elevated-base-for-outdoor-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 9, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "ventilated-outdoor-cat-catio", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 10, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "reflective-uv-roof-cover", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null }
     ]
   },
   "colecoes": [
@@ -107,6 +109,38 @@
       "seo_titulo": "Foldable Outdoor Cat Shelter — Portable & Waterproof — Wagsly",
       "seo_descricao": "A portable waterproof shelter that folds flat, ideal for caretakers who move between feeding locations.",
       "pdp": { "eyebrow": "Takes it anywhere", "lede": "Fold it flat, set it up wherever the colony needs shelter today.", "proof": "", "season": "Spring–summer" }
+    },
+    {
+      "handle": "ventilated-outdoor-cat-catio",
+      "titulo": "Ventilated Outdoor Cat Catio",
+      "tipo": "Pet House",
+      "tags": ["waterproof", "summer", "multi-cat", "catio"],
+      "colecao": "summer-shelters",
+      "preco": "179.00",
+      "de": "249.00",
+      "sku": "WGS-SHELTER-04",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>A ventilated mesh enclosure for colony caretakers managing 2 or more cats — waterproof roof, full airflow, room to move.</p>",
+      "seo_titulo": "Ventilated Outdoor Cat Catio | Multi-Cat Summer Shelter — Wagsly",
+      "seo_descricao": "A ventilated, waterproof catio built for colony caretakers looking after multiple cats through the summer.",
+      "pdp": { "eyebrow": "Room for the whole colony", "lede": "Full mesh ventilation and a waterproof roof, built for 2 or more cats.", "proof": "", "season": "Spring–summer" }
+    },
+    {
+      "handle": "reflective-uv-roof-cover",
+      "titulo": "Reflective UV Roof Cover",
+      "tipo": "Pet Accessory",
+      "tags": ["cooling", "accessory", "uv"],
+      "colecao": "cooling-accessories",
+      "preco": "11.99",
+      "de": "11.99",
+      "sku": "WGS-ACC-04",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>Reflects direct sunlight off any shelter roof, cutting down the heat that builds up inside on the hottest days.</p>",
+      "seo_titulo": "Reflective UV Roof Cover for Cat Shelters — Wagsly",
+      "seo_descricao": "A reflective roof cover that keeps any outdoor cat shelter cooler on hot, sunny days.",
+      "pdp": { "eyebrow": "Blocks the sun", "lede": "Reflects heat away before it builds up inside.", "proof": "", "season": "Year-round accessory" }
     },
     {
       "handle": "cooling-mat-for-pet-house",
