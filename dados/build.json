@@ -33,15 +33,18 @@
   },
   "imagens_pdp": {
     "fonte": "produto_unico_qualificado_sem_auditoria_carrossel",
-    "concorrentes_auditados": [],
-    "faixa_nicho": { "min": null, "max": null },
-    "achado": "Auditoria de carrossel de concorrentes não rodou nesta pesquisa — só 1 concorrente direto qualificado (Clawsable), amostra insuficiente pra estabelecer padrão de nicho. A sequência abaixo segue o padrão genérico (packshot + lifestyle + prova) em vez de um padrão descoberto por auditoria.",
+    "concorrentes_auditados": [
+      { "loja": "Clawsable", "dominio": "clawsable.com", "n_imagens": 12, "observacao": "packshot de estúdio + cena lifestyle com infográfico de material (foil/oxford) sobreposto — os dois times de imagem que o nicho usa" },
+      { "loja": "Aivituvin", "dominio": "aivituvin.com", "n_imagens": 13, "observacao": "quase todo o carrossel é infográfico técnico (corte explodido, comparação 'ours vs others'), pouquíssima foto de lifestyle pura — prioriza prova de engenharia sobre emoção" }
+    ],
+    "faixa_nicho": { "min": 12, "max": 13 },
+    "achado": "Amostra de 2 concorrentes (não os 5-6 ideais — só 2 lojas qualificaram nesta pesquisa). Nas duas, zero imagem do carrossel mostra o abrigo em cenário de calor/verão — todas as cenas lifestyle são de neve/inverno. Isso é literalmente a mesma lacuna do catálogo, agora confirmada também no material visual: a Wagsly pode ser a primeira a fotografar o produto no cenário que ele promete (quintal ensolarado, gato se refrescando), em vez de reciclar o cenário de inverno que domina o nicho.",
     "sequencia": [
-      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_desktop", "produto_handle": null, "descricao": "hero da home, abrigo no quintal com gato entrando", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 03, card 1." },
-      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_mobile", "produto_handle": null, "descricao": "mesmo hero, vertical dedicada", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 03, card 2." },
-      { "posicao": 1, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "packshot em fundo liso", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 1." },
-      { "posicao": 2, "tipo": "lifestyle", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "gato entrando no abrigo no quintal", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 2." },
-      { "posicao": 3, "tipo": "macro_prova", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "macro da costura à prova d'água", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 3." },
+      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_desktop", "produto_handle": null, "descricao": "hero da home, abrigo no quintal com gato entrando", "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/2-clawsable.webp", "prompt": "Ver paginas/identidade-visual.html, seção 03, card 1." },
+      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_mobile", "produto_handle": null, "descricao": "mesmo hero, vertical dedicada", "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/2-clawsable.webp", "prompt": "Ver paginas/identidade-visual.html, seção 03, card 2." },
+      { "posicao": 1, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "packshot em fundo liso", "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/1-clawsable.webp", "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 1." },
+      { "posicao": 2, "tipo": "lifestyle", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "gato entrando no abrigo no quintal", "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/2-clawsable.webp", "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 2." },
+      { "posicao": 3, "tipo": "macro_prova", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "macro da costura à prova d'água", "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/3-aivituvin.jpg", "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 3." },
       { "posicao": 4, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "large-ventilated-cat-shelter", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
       { "posicao": 5, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "foldable-portable-cat-shelter", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
       { "posicao": 6, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "cooling-mat-for-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
