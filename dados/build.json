@@ -21,6 +21,34 @@
     "logo": null,
     "announcement": "Waterproof. Ventilated. Built for summer — not another heated box."
   },
+  "identidade_visual": {
+    "logos": [
+      { "tipo": "wordmark", "descricao": "logo principal, ícone de gota+telhado + texto Wagsly",
+        "prompt": "CONTEXTO: identidade visual de e-commerce de pet care premium, wordmark tipográfico para marca de abrigos externos para gatos de rua/comunitários.\n\nA MARCA: Wagsly é funcional e direta. Ícone de gota d'água combinada com telhado de casinha antes do texto \"Wagsly\", peso semibold, cantos levemente arredondados.\n\nESTILO: paleta musgo profundo #2E6E5E + azul água #4A9FB8 no ícone. Sans-serif humanista, sem serifas, sem gradiente pesado.\n\nFORMATO: fundo transparente, 2000px de largura, sem tagline." },
+      { "tipo": "icone_perfil", "descricao": "ícone quadrado pra foto de perfil, legível a 64px",
+        "prompt": "CONTEXTO: ícone de marca, foto de perfil de rede social.\n\nREFERÊNCIA: o símbolo (gota+telhado) do wordmark, isolado.\n\nESTILO: símbolo branco #F4EFE4 sobre fundo sólido musgo #2E6E5E, formas simples e ousadas.\n\nFORMATO: 1:1, 512x512px, fundo sólido." },
+      { "tipo": "capa_facebook", "descricao": "capa da fan page, wordmark + quintal desfocado ao fundo",
+        "prompt": "CONTEXTO: capa de página do Facebook, e-commerce de pet care, clima de quintal em tarde de verão.\n\nREFERÊNCIA: o wordmark, posicionado no terço esquerdo.\n\nA CENA: ao fundo desfocado, abrigo de gato num quintal gramado, luz dourada de fim de tarde.\n\nMUNDO DA MARCA: musgo profundo + areia clara, azul água como detalhe pontual.\n\nFORMATO: 1640x624px, wordmark longe da borda inferior esquerda (avatar circular do Facebook)." }
+    ]
+  },
+  "imagens_pdp": {
+    "fonte": "produto_unico_qualificado_sem_auditoria_carrossel",
+    "concorrentes_auditados": [],
+    "faixa_nicho": { "min": null, "max": null },
+    "achado": "Auditoria de carrossel de concorrentes não rodou nesta pesquisa — só 1 concorrente direto qualificado (Clawsable), amostra insuficiente pra estabelecer padrão de nicho. A sequência abaixo segue o padrão genérico (packshot + lifestyle + prova) em vez de um padrão descoberto por auditoria.",
+    "sequencia": [
+      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_desktop", "produto_handle": null, "descricao": "hero da home, abrigo no quintal com gato entrando", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 03, card 1." },
+      { "posicao": 0, "tipo": "banner_home", "status": "nova", "formato": "banner_mobile", "produto_handle": null, "descricao": "mesmo hero, vertical dedicada", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 03, card 2." },
+      { "posicao": 1, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "packshot em fundo liso", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 1." },
+      { "posicao": 2, "tipo": "lifestyle", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "gato entrando no abrigo no quintal", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 2." },
+      { "posicao": 3, "tipo": "macro_prova", "status": "nova", "produto_handle": "waterproof-outdoor-cat-shelter", "descricao": "macro da costura à prova d'água", "referencia_cena_arquivo": null, "prompt": "Ver paginas/identidade-visual.html, seção 04, produto 1, card 3." },
+      { "posicao": 4, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "large-ventilated-cat-shelter", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 5, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "foldable-portable-cat-shelter", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 6, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "cooling-mat-for-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 7, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "elevated-outdoor-pet-water-bowl", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null },
+      { "posicao": 8, "tipo": "still_produto_packshot", "status": "nova", "produto_handle": "elevated-base-for-outdoor-pet-house", "descricao": "packshot — repetir método do produto 1, ver nota da seção 04", "referencia_cena_arquivo": null, "prompt": null }
+    ]
+  },
   "colecoes": [
     { "handle": "summer-shelters", "titulo": "Summer Shelters", "descricao_html": "<p>Waterproof, ventilated shelters built for hot weather — the opposite of the heated houses everyone else sells.</p>" },
     { "handle": "cooling-accessories", "titulo": "Cooling Accessories", "descricao_html": "<p>Add-ons that make any shelter cooler and drier.</p>" },
