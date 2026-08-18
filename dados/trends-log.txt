@@ -1,0 +1,16 @@
+
+== outdoor cat house | feral cat shelter | winter cat shelter | US | today 12-m
+   outdoor cat house: estavel (razao 0.88, pico 2025-11-30 = 100)
+   feral cat shelter: em queda (razao 0.54, pico 2026-01-18 = 21)
+   winter cat shelter: em queda (razao 0.02, pico 2026-01-18 = 23)
+
+   Em ascensao — outdoor cat house:
+     gdlf outdoor cat house  (+250%)
+     cat house indoor  (+120%)
+     large outdoor cat house  (+110%)
+     waterproof outdoor cat house  (+100%)
+     outdoor cat house weatherproof  (+60%)
+     best outdoor cat house  (+50%)
+
+salvo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\trends.json
+salvo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\trends-today-12-m-US.csv

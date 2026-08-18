@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wagsly — mockup home</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'Segoe UI',Inter,sans-serif;background:#F4EFE4;color:#2B2B26;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:#2E6E5E;color:#F4EFE4;padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+nav a{color:#F4EFE4;text-decoration:none;font-size:13px;margin-left:18px;opacity:.9}
+.cart{background:#4A9FB8;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:700}
+/* BLOCO: hero */
+.hero{background:linear-gradient(135deg,#2E6E5E,#245a4c);color:#fff;padding:46px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.1fr 1fr}}
+.hero h1{font-size:clamp(26px,5vw,40px);font-weight:800;line-height:1.15;margin-bottom:14px}
+.hero p{opacity:.92;margin-bottom:18px;max-width:460px}
+.btn{display:inline-block;background:#F4EFE4;color:#2E6E5E;padding:13px 26px;border-radius:8px;font-weight:800;text-decoration:none;font-size:14px}
+.imgph{background:rgba(255,255,255,.14);border:1px dashed rgba(255,255,255,.5);border-radius:14px;height:220px;display:flex;align-items:center;justify-content:center;font-size:12px;text-align:center;padding:14px}
+/* BLOCO: trust bar */
+.trust{background:#fff;border-bottom:1px solid #e6ddc9;padding:12px 0}
+.trust .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:10px;font-size:12px;font-weight:700;color:#2E6E5E}
+/* BLOCO: produtos_grade */
+section.prods{padding:44px 0}
+h2.sec{font-size:22px;font-weight:800;margin-bottom:6px;color:#2B2B26}
+p.sub{color:#6b6a5f;margin-bottom:24px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e6ddc9}
+.card .imgph{height:150px;background:#eef3ee;border:1px dashed #b9cdbf;color:#5c7c6f;border-radius:0}
+.card .info{padding:14px}
+.card h3{font-size:14.5px;margin-bottom:6px}
+.card .price{font-weight:800;color:#2E6E5E}
+/* BLOCO: beneficios */
+.beneficios{background:#2B2B26;color:#F4EFE4;padding:44px 0}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px}
+.bitem b{display:block;font-size:15px;margin-bottom:6px;color:#4A9FB8}
+.bitem p{font-size:13px;color:#c9c8bd}
+/* BLOCO: prova_social */
+.reviews{padding:44px 0;text-align:center}
+.stars{color:#4A9FB8;font-size:22px;margin-bottom:10px}
+/* BLOCO: footer */
+footer{background:#2E6E5E;color:#cfe3da;padding:30px 0;font-size:12px;text-align:center}
+@media(max-width:480px){
+  .hero h1{font-size:24px}
+  .grid{grid-template-columns:1fr 1fr}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="logo">Wagsly</div>
+<nav><a href="#">Shelters</a><a href="#">Accessories</a><a href="#">Reviews</a></nav>
+<div class="cart">Cart (0)</div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<h1>Built for the heat.<br>Not the cold.</h1>
+<p>A ventilated, waterproof shelter that keeps the stray or outdoor cat you care for cool and dry all summer long.</p>
+<a class="btn" href="#">Shop the Summer Shelter →</a>
+</div>
+<div class="imgph">IMAGEM · abrigo à prova d'água no quintal, gato de rua entrando · packshot + lifestyle</div>
+</div></section>
+
+<div class="trust"><div class="wrap">
+<span>✓ Waterproof tested</span><span>✓ Ships from the US</span><span>✓ 1,000+ happy caretakers</span>
+</div></div>
+
+<section class="prods"><div class="wrap">
+<h2 class="sec">Summer Shelters</h2>
+<p class="sub">Ventilated, waterproof, ready in minutes.</p>
+<div class="grid">
+<div class="card"><div class="imgph">IMAGEM · Abrigo Standard</div><div class="info"><h3>Waterproof Outdoor Cat Shelter</h3><div class="price">$79.00</div></div></div>
+<div class="card"><div class="imgph">IMAGEM · Abrigo Grande</div><div class="info"><h3>Large Ventilated Cat Shelter</h3><div class="price">$99.00</div></div></div>
+<div class="card"><div class="imgph">IMAGEM · Abrigo Dobrável</div><div class="info"><h3>Foldable Portable Cat Shelter</h3><div class="price">$69.00</div></div></div>
+</div>
+</div></section>
+
+<section class="beneficios"><div class="wrap">
+<h2 class="sec" style="color:#F4EFE4">Why cat caretakers choose Wagsly</h2>
+<div class="bgrid">
+<div class="bitem"><b>Waterproof</b><p>Fully sealed against heavy rain, tested and reviewed.</p></div>
+<div class="bitem"><b>Ventilated</b><p>Cross-airflow design that never traps heat inside.</p></div>
+<div class="bitem"><b>Fast setup</b><p>Ready to place outdoors in under 5 minutes.</p></div>
+</div>
+</div></section>
+
+<section class="reviews"><div class="wrap">
+<div class="stars">★★★★★</div>
+<h2 class="sec">"Finally, a shelter made for our summers"</h2>
+<p class="sub">Real reviews from verified buyers — same standard the category leader (Clawsable) uses for winter shelters.</p>
+</div></section>
+
+<footer><div class="wrap">Wagsly · Built for hot climates · Shipping &amp; returns · Contact</div></footer>
+</body>
+</html>

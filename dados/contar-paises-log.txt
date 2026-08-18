@@ -1,0 +1,16 @@
+Contagem — 2 termo(s) × 3 país(es)
+Escopo: país a país, somente status "active"
+Fonte: Biblioteca pública (raspagem)
+(o MCP não filtra por país; para recorte de país a raspagem é a única fonte válida)
+
+         88  CA  "outdoor cat house"
+         93  AU  "outdoor cat house"
+         36  DE  "outdoor cat house"
+         25  CA  "waterproof cat shelter"
+         25  AU  "waterproof cat shelter"
+          0  DE  "waterproof cat shelter"
+
+Escopo: país a país, somente status "active"
+Fonte usada: Biblioteca pública (raspagem)
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\contagem-2026-08-18.json
+Lembrete: não compare estes números com os de outro escopo.

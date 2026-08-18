@@ -1,0 +1,35 @@
+[
+ {
+  "marca": "Cattasaurus Peekaboo Cat Cave",
+  "dominio": "cattasaurus.com",
+  "anuncios": 44,
+  "diasMaisVelho": 119,
+  "diasMediana": 28,
+  "variacoesMax": 3,
+  "variacoesSoma": 53,
+  "sustentado": true,
+  "escala": 494.4
+ },
+ {
+  "marca": "Cat Wellness Journal",
+  "dominio": "cattasaurus.com",
+  "anuncios": 3,
+  "diasMaisVelho": 116,
+  "diasMediana": 38,
+  "variacoesMax": 1,
+  "variacoesSoma": 3,
+  "sustentado": true,
+  "escala": 96.6
+ },
+ {
+  "marca": "Margaret Ellison",
+  "dominio": "cattasaurus.com",
+  "anuncios": 3,
+  "diasMaisVelho": 102,
+  "diasMediana": 58,
+  "variacoesMax": 1,
+  "variacoesSoma": 3,
+  "sustentado": true,
+  "escala": 88.19999999999999
+ }
+]

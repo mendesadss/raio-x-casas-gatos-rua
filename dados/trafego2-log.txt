@@ -1,0 +1,14 @@
+
+== clawsable.com | tentativa 1/5
+   -> OK | visitas: 8.6K | rank: - | bounce: 2.43%
+   paises: United States 69.27%, United Kingdom 14.45%, Canada 11.42%, India 4.86%
+
+== cattasaurus.com | tentativa 1/5
+   -> OK | visitas: 96.3K | rank: 407,120 | bounce: 41.92%
+   paises: United States 79.64%, Germany 4.82%, Spain 2.3%, Thailand 2.24%, Mexico 2.18%, Others 8.82%
+   demografia: F 37% M 37% faixa 25 - 34
+
+=== RESUMO ===
+wagsly.uk                  -         SEM DADOS
+clawsable.com              8.6K      OK
+cattasaurus.com            96.3K     OK

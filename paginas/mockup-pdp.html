@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wagsly — mockup PDP</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'Segoe UI',Inter,sans-serif;background:#F4EFE4;color:#2B2B26;line-height:1.5;padding-bottom:70px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:#2E6E5E;color:#F4EFE4;padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px}
+.cart{background:#4A9FB8;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:700}
+/* BLOCO: pdp_galeria_compra */
+.pdp{padding:30px 0}
+.pdp .wrap{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:860px){.pdp .wrap{grid-template-columns:1fr 1fr}}
+.gal .main{background:#eef3ee;border:1px dashed #b9cdbf;border-radius:14px;height:340px;display:flex;align-items:center;justify-content:center;color:#5c7c6f;font-size:12.5px;text-align:center;padding:16px;margin-bottom:10px}
+.gal .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.gal .thumb{background:#eef3ee;border:1px dashed #b9cdbf;border-radius:8px;height:60px;font-size:9px;color:#5c7c6f;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.buy .badge{display:inline-block;background:#4A9FB8;color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+.buy h1{font-size:24px;font-weight:800;margin-bottom:8px;line-height:1.2}
+.stars{color:#4A9FB8;font-size:14px;margin-bottom:14px}
+.price{font-size:28px;font-weight:800;color:#2E6E5E;margin-bottom:16px}
+.price .old{font-size:15px;color:#9a9184;text-decoration:line-through;margin-left:8px;font-weight:500}
+/* BLOCO: order_bump */
+.bump{background:#fff;border:1px solid #e6ddc9;border-radius:10px;padding:12px;display:flex;gap:10px;align-items:center;margin-bottom:16px}
+.bump input{width:18px;height:18px}
+.bump b{font-size:13px}
+.bump span{font-size:12px;color:#6b6a5f;display:block}
+.addtocart{display:block;width:100%;background:#2E6E5E;color:#fff;text-align:center;padding:15px;border-radius:9px;font-weight:800;font-size:15px;text-decoration:none;margin-bottom:12px}
+.trust-mini{font-size:12px;color:#6b6a5f;display:flex;gap:14px;flex-wrap:wrap}
+/* BLOCO: descricao */
+.desc{background:#fff;border-radius:12px;padding:20px;margin-top:10px;font-size:13.5px;color:#4a493f}
+.desc h3{font-size:14px;margin-bottom:8px;color:#2B2B26}
+/* BLOCO: reviews */
+.revs{padding:34px 0}
+.revcard{background:#fff;border:1px solid #e6ddc9;border-radius:10px;padding:14px;margin-top:10px}
+.revcard .stars{margin-bottom:6px}
+.revcard p{font-size:13px;color:#4a493f}
+.revcard b{font-size:12.5px}
+/* BLOCO: sticky_mobile — nunca posicao fixa dentro do iframe */
+.sticky{background:#fff;border-top:1px solid #e6ddc9;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.sticky b{color:#2E6E5E;font-size:16px}
+.sticky a{background:#2E6E5E;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:800;font-size:13px}
+@media(max-width:480px){
+  .gal .thumbs{grid-template-columns:repeat(2,1fr)}
+  .gal .thumb{height:70px}
+  .buy h1{font-size:19px}
+  .price{font-size:23px}
+  .sticky{position:sticky;bottom:0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Wagsly</div><div class="cart">Cart (0)</div></div></header>
+
+<section class="pdp"><div class="wrap">
+<div class="gal">
+<div class="main">IMAGEM 1 · packshot do abrigo, fundo liso</div>
+<div class="thumbs">
+<div class="thumb">IMAGEM 2 · gato entrando, lifestyle quintal</div>
+<div class="thumb">IMAGEM 3 · detalhe da costura à prova d'água</div>
+<div class="thumb">IMAGEM 4 · vista de cima, ventilação</div>
+<div class="thumb">IMAGEM 5 · guia de medidas</div>
+</div>
+</div>
+<div class="buy">
+<span class="badge">WATERPROOF · VENTILATED</span>
+<h1>Waterproof Outdoor Cat Shelter — Ventilated Summer Cat House</h1>
+<div class="stars">★★★★★ <span style="color:#6b6a5f;font-weight:400">(214 reviews)</span></div>
+<div class="price">$79.00 <span class="old">$119.00</span></div>
+<div class="bump"><input type="checkbox" checked><div><b>+ Elevated Anti-Moisture Base</b><span>Add for $9.99 — keeps the shelter dry off the ground</span></div></div>
+<a class="addtocart" href="#">Add to Cart — $79.00</a>
+<div class="trust-mini"><span>✓ Ships from the US</span><span>✓ 30-day guarantee</span><span>✓ Free returns</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="desc">
+<h3>Built for hot weather, not cold</h3>
+<p>Fully waterproof shell with cross-ventilation that keeps the inside cool even on the hottest days. Ready to place outdoors in under 5 minutes — no tools needed.</p>
+</div>
+</div></section>
+
+<section class="revs"><div class="wrap">
+<h3 style="font-size:16px;margin-bottom:4px">What caretakers are saying</h3>
+<div class="revcard"><div class="stars">★★★★★</div><p><b>Maria T.</b> — "Finally something made for summer, not another heated box. My colony cats use it every afternoon."</p></div>
+<div class="revcard"><div class="stars">★★★★★</div><p><b>Diane R.</b> — "Survived a full week of storms with zero leaks."</p></div>
+</div></section>
+
+<div class="sticky"><b>$79.00</b><a href="#">Add to Cart</a></div>
+</body>
+</html>

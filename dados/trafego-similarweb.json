@@ -1,0 +1,87 @@
+{
+ "wagsly.uk": {
+  "visitas": null,
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": null,
+  "pagesPerVisit": null,
+  "duracao": null,
+  "status": "SEM DADOS",
+  "print": "prints/sw-wagsly_uk.jpg",
+  "dominio": "wagsly.uk"
+ },
+ "clawsable.com": {
+  "visitas": "8.6K",
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": "2.43%",
+  "pagesPerVisit": "1.72",
+  "duracao": "00:01:36",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "69.27%"
+   },
+   {
+    "pais": "United Kingdom",
+    "pct": "14.45%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "11.42%"
+   },
+   {
+    "pais": "India",
+    "pct": "4.86%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-clawsable_com.jpg",
+  "dominio": "clawsable.com"
+ },
+ "cattasaurus.com": {
+  "visitas": "96.3K",
+  "rankGlobal": "407,120",
+  "rankPais": "89,338",
+  "rankCategoria": "528",
+  "bounce": "41.92%",
+  "pagesPerVisit": "2.42",
+  "duracao": "00:00:55",
+  "rank3mAtras": "457,133",
+  "rankAtual": "407,120",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "79.64%"
+   },
+   {
+    "pais": "Germany",
+    "pct": "4.82%"
+   },
+   {
+    "pais": "Spain",
+    "pct": "2.3%"
+   },
+   {
+    "pais": "Thailand",
+    "pct": "2.24%"
+   },
+   {
+    "pais": "Mexico",
+    "pct": "2.18%"
+   },
+   {
+    "pais": "Others",
+    "pct": "8.82%"
+   }
+  ],
+  "pctMasculino": "37%",
+  "pctFeminino": "37%",
+  "faixaEtaria": "25 - 34",
+  "status": "OK",
+  "print": "prints/sw-cattasaurus_com.jpg",
+  "dominio": "cattasaurus.com"
+ }
+}

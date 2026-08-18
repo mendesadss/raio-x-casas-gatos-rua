@@ -1,0 +1,15 @@
+Mineração — 1 tarefa(s) | pais=US | status=active | midia=all | max=50/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== busca: Clawsable
+      0 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 0   |   marcas: 0
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-12-10.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===

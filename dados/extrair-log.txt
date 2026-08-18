@@ -1,0 +1,71 @@
+Mineração — 4 tarefa(s) | pais=US | status=active | midia=all | max=150/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== busca: outdoor cat house
+    150 anúncios
+
+== busca: waterproof outdoor cat house
+     10 anúncios
+
+== busca: large outdoor cat house
+     55 anúncios
+
+== busca: feral cat shelter
+     81 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 282   |   marcas: 61
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-11-43.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+   1     6   60   39    --   VeraBooks-ct  → website.literiess.com
+   2   151   34   34   SIM  Anna Rodriguez  → kittysupps.com
+   3    87   32   32   SIM  Vet Talks  → kittysupps.com
+   4     2   60   20    --   Revenge or Love?-ct  → website.novelbars.com
+   5     2   35   21    --   LeReader-Huu  → website.kwmobi.com
+   6    40   23   23    --   Chewy  → itunes.apple.com
+   7    45   15   15    --   The Cat Magazine  → kittysupps.com
+   8   192    1    1   SIM  Travel Cat - Your Cat Backpack  → yourcatbackpack.com
+   9    98    5    5   SIM  Temu  → temu.com
+  10   158    1    1   SIM  Rockin' Cat  → rockincat.com
+  11   157    1    1   SIM  Feline Health Institute  → kittysupps.com
+  12    41   12    7    --   Wellness Insider  → alevia.com
+  13     7   13    9    --   Billionaire Daddy  → website.literiess.com
+  14   113    2    2   SIM  Rablaisie wow  → rablaisie.com
+  15    57    5    5    --   Margaret Ellison  → cattasaurus.com
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===
+ 282/282  adArchiveId
+ 282/282  adLibraryUrl
+ 282/282  pageId
+ 282/282  pageName
+ 282/282  pageUrl
+ 274/282  pageProfilePictureUrl
+ 282/282  pageCategories
+ 282/282  pageLikeCount
+ 282/282  isActive
+ 282/282  startDate
+ 282/282  endDate
+ 282/282  platforms
+ 282/282  bodyText
+ 273/282  title
+ 282/282  ctaText
+ 282/282  ctaType
+ 275/282  linkUrl
+ 275/282  linkDomain
+ 267/282  linkCaption
+ 203/282  linkDescription
+ 282/282  displayFormat
+ 248/282  imageUrls
+  34/282  videoUrls
+  34/282  videoPreviewUrls
+ 282/282  categories
+ 282/282  containsAiMedia
+  86/282  impressions
+   0/282  spend
+   0/282  currency
+ 282/282  gatedType
+ 213/282  collationCount
+  37/282  cardsCount

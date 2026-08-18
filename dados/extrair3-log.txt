@@ -1,0 +1,68 @@
+Mineração — 3 tarefa(s) | pais=US | status=active | midia=all | max=150/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== busca: heated cat house outdoor
+     40 anúncios
+
+== busca: insulated outdoor cat shelter
+      0 anúncios
+
+== busca: elevated cat shelter
+    150 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 190   |   marcas: 28
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-11-49.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+   1   141   89   59   SIM  Anna Rodriguez  → kittysupps.com
+   2   156   25   25   SIM  Susan Davis  → kittysupps.com
+   3     2   33   21    --   LeReader-Huu  → website.kwmobi.com
+   4   166   13   13   SIM  North Valley Animal Rescue  → kittysupps.com
+   5    87   13   13   SIM  Vet Talks  → kittysupps.com
+   6    40   16   16    --   Chewy  → itunes.apple.com
+   7   167    7    7   SIM  Healthy Cat Blog  → kittysupps.com
+   8    19    8    8    --   Fungus Free Reset  → tryorgatics.com
+   9   112    1    1   SIM  Margaret Rose  → kittysupps.com
+  10    75    3    3   SIM  Sharon Miller  → getpurrvita.com
+  11    95    1    1   SIM  Riverside Animal Rescue  → kittysupps.com
+  12    60    2    1   SIM  Cat Care Daily  → pawira.com
+  13    42    2    2    --   Life With Cats  → kittysupps.com
+  14    45    1    1    --   Cat Wellness Journal  → cattasaurus.com
+  15    15    3    3    --   Actinic Keratosis Reset  → dermiqua.com
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===
+ 190/190  adArchiveId
+ 190/190  adLibraryUrl
+ 190/190  pageId
+ 190/190  pageName
+ 190/190  pageUrl
+ 189/190  pageProfilePictureUrl
+ 190/190  pageCategories
+ 190/190  pageLikeCount
+ 190/190  isActive
+ 190/190  startDate
+ 190/190  endDate
+ 190/190  platforms
+ 190/190  bodyText
+ 188/190  title
+ 190/190  ctaText
+ 190/190  ctaType
+ 189/190  linkUrl
+ 189/190  linkDomain
+ 188/190  linkCaption
+ 150/190  linkDescription
+ 190/190  displayFormat
+ 186/190  imageUrls
+   4/190  videoUrls
+   4/190  videoPreviewUrls
+ 190/190  categories
+ 190/190  containsAiMedia
+  18/190  impressions
+   0/190  spend
+   0/190  currency
+ 190/190  gatedType
+ 157/190  collationCount
+  16/190  cardsCount

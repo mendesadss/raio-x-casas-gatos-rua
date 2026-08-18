@@ -1,0 +1,72 @@
+{
+  "clawsable.com": {
+    "nome": "Clawsable",
+    "anuncios_ativos": { "US": 11, "CA": 10, "GB": 0 },
+    "wayback_primeira_captura": "2018-08-08",
+    "primeiro_produto_casa": "2023-09-05",
+    "tranco": "sem ranking",
+    "trafego": {
+      "visitas": "8.6K",
+      "visitas_exatas": 8600,
+      "snapshot": "2026-08",
+      "faixa_exibida": null,
+      "variacao_mes": null
+    },
+    "reviews": { "alegado_home": 1138, "verificado_amostra": 1022, "amostra_produtos": 4, "pedidos_estimados_min": 34067, "pedidos_estimados_max": 102200 },
+    "google_ads_transparency": { "anuncia": true, "anuncios": 35 },
+    "tech_stack": ["judge.me", "bold", "clarity", "gtag", "pinterest_pixel", "tiktok_pixel"],
+    "socials": ["instagram", "tiktok", "facebook", "pinterest", "youtube"],
+    "criativo_campeao_dias": 133,
+    "modelo": "dropship_de_marca",
+    "veredito": "MODELAR",
+    "nivel_scorecard": 7,
+    "defensabilidade": "CONSTRUIVEL"
+  },
+  "cattasaurus.com": {
+    "nome": "Cattasaurus",
+    "anuncios_ativos": { "US": 610, "CA": 88, "GB": 0 },
+    "wayback_primeira_captura": "2021-11-27",
+    "tranco_ultimo": 1115451,
+    "trafego": { "visitas": null, "visitas_exatas": null, "snapshot": null },
+    "amostra_50_ads": { "janela_dias": 111, "criativos_unicos": 24, "duplicacao": 2.1, "criativo_campeao_dias": 119 },
+    "google_ads_transparency": { "anuncia": true, "anuncios": 300 },
+    "tech_stack": ["klaviyo", "triplewhale", "bold", "upcart", "stamped", "snap_pixel", "gtm"],
+    "modelo": "marca",
+    "veredito": "OBSERVAR",
+    "escopo": "adjacente (indoor, nao outdoor)"
+  },
+  "wagsly.uk": {
+    "nome": "Wagsly",
+    "produto_url": "https://wagsly.uk/products/stray-cat-houses-with-mat-waterproof-summer-cool-shelter-foldable-pet-cave-nest-sleeping-beds-for-outdoor-cats-small-dog-jj0750",
+    "gate": "reprovado - zero prova de venda (0 anuncios ativos, sem Wayback, sem Tranco, sem trafego SimilarWeb, 0 reviews, sem rede social)",
+    "catalogo_produtos": 13,
+    "primeiro_produto": "2026-06-14"
+  },
+  "_mercados": {
+    "termo_amplo": "outdoor cat house",
+    "termo_angulo": "waterproof cat shelter",
+    "paises": [
+      { "pais": "US", "amplo": 520, "angulo": 53, "razao": 0.102 },
+      { "pais": "GB", "amplo": 71, "angulo": 14, "razao": 0.197 },
+      { "pais": "AU", "amplo": 93, "angulo": 25, "razao": 0.269 },
+      { "pais": "CA", "amplo": 88, "angulo": 25, "razao": 0.284 },
+      { "pais": "DE", "amplo": 36, "angulo": 0, "razao": null }
+    ]
+  },
+  "_trends": {
+    "geo": "US",
+    "periodo": "today 12-m",
+    "termos": {
+      "outdoor cat house": { "razao": 0.88, "classificacao": "estavel" },
+      "feral cat shelter": { "razao": 0.54, "classificacao": "em_queda" },
+      "winter cat shelter": { "razao": 0.02, "classificacao": "em_queda" }
+    },
+    "em_ascensao": [
+      { "termo": "gdlf outdoor cat house", "variacao": "+250%" },
+      { "termo": "large outdoor cat house", "variacao": "+110%" },
+      { "termo": "waterproof outdoor cat house", "variacao": "+100%" },
+      { "termo": "outdoor cat house weatherproof", "variacao": "+60%" }
+    ]
+  },
+  "_benchmark_irp": { "setor": "Pet Care", "mes": "2026-07", "conversao": 0.0295, "ticket_gbp": 80.79, "cpa_pct_receita": 0.0922 }
+}

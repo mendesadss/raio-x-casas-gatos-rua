@@ -1,0 +1,152 @@
+{
+  "_comentario": "Raio-X Wagsly / Casas para Gatos de Rua. Escopo reduzido: sem auditoria de carrossel de imagens_pdp (só 1 concorrente qualificado, sem base pra padrao de imagem), sem identidade_visual completa (logos nao gerados nesta sessao).",
+  "marca": {
+    "nome": "Wagsly",
+    "pais": "US",
+    "moeda": "USD",
+    "idioma": "en",
+    "paleta": {
+      "bg": "#F4EFE4",
+      "bg2": "#EAE2CE",
+      "primary": "#2E6E5E",
+      "accent": "#4A9FB8",
+      "ink": "#2B2B26",
+      "good": "#4A9FB8",
+      "line": "#E6DDC9"
+    },
+    "fontes": {
+      "titulo": { "nome": "Inter", "handle": "inter_n7" },
+      "corpo":  { "nome": "Inter", "handle": "inter_n4" }
+    },
+    "logo": null,
+    "announcement": "Waterproof. Ventilated. Built for summer — not another heated box."
+  },
+  "colecoes": [
+    { "handle": "summer-shelters", "titulo": "Summer Shelters", "descricao_html": "<p>Waterproof, ventilated shelters built for hot weather — the opposite of the heated houses everyone else sells.</p>" },
+    { "handle": "cooling-accessories", "titulo": "Cooling Accessories", "descricao_html": "<p>Add-ons that make any shelter cooler and drier.</p>" },
+    { "handle": "elevated-base", "titulo": "Elevated Base", "descricao_html": "<p>Keeps shelters off the wet ground.</p>" }
+  ],
+  "produtos": [
+    {
+      "handle": "waterproof-outdoor-cat-shelter",
+      "titulo": "Waterproof Outdoor Cat Shelter — Ventilated Summer Cat House",
+      "tipo": "Pet House",
+      "tags": ["waterproof", "summer", "outdoor-cat"],
+      "colecao": "summer-shelters",
+      "preco": "79.00",
+      "de": "119.00",
+      "sku": "WGS-SHELTER-01",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>A fully waterproof shelter built for hot, wet climates — not another heated box designed for winter. Cross-ventilation keeps the inside cool even on the hottest afternoons, and the sealed shell holds up through heavy rain.</p><ul><li>Fully waterproof shell, tested against heavy rain</li><li>Cross-ventilation design — never traps heat inside</li><li>Ready to place outdoors in under 5 minutes</li><li>Fits 1 adult cat comfortably</li></ul>",
+      "seo_titulo": "Waterproof Outdoor Cat Shelter | Ventilated Summer Cat House — Wagsly",
+      "seo_descricao": "Give the stray or outdoor cat you care for a shelter built for hot weather: waterproof, ventilated, and easy to set up in minutes.",
+      "pdp": {
+        "eyebrow": "Built for the heat, not the cold",
+        "lede": "The shelter that actually keeps cats cool — ventilated, waterproof, ready for the cat you care for every summer.",
+        "proof": "",
+        "season": "Spring–summer (launch Feb–Mar, ahead of peak heat)"
+      }
+    },
+    {
+      "handle": "large-ventilated-cat-shelter",
+      "titulo": "Large Ventilated Cat Shelter",
+      "tipo": "Pet House",
+      "tags": ["waterproof", "summer", "multi-cat"],
+      "colecao": "summer-shelters",
+      "preco": "99.00",
+      "de": "139.00",
+      "sku": "WGS-SHELTER-02",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>The same waterproof, ventilated construction as our standard shelter, sized up for colonies of 2 or more cats.</p>",
+      "seo_titulo": "Large Outdoor Cat Shelter — Multi-Cat, Ventilated — Wagsly",
+      "seo_descricao": "A bigger waterproof shelter for colony caretakers looking after more than one cat.",
+      "pdp": { "eyebrow": "For colonies of 2+", "lede": "One shelter, room for the whole colony to stay cool together.", "proof": "", "season": "Spring–summer" }
+    },
+    {
+      "handle": "foldable-portable-cat-shelter",
+      "titulo": "Foldable Portable Cat Shelter",
+      "tipo": "Pet House",
+      "tags": ["waterproof", "portable"],
+      "colecao": "summer-shelters",
+      "preco": "69.00",
+      "de": "99.00",
+      "sku": "WGS-SHELTER-03",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>Folds flat for easy storage or moving between feeding spots — same waterproof, ventilated build as the rest of the line.</p>",
+      "seo_titulo": "Foldable Outdoor Cat Shelter — Portable & Waterproof — Wagsly",
+      "seo_descricao": "A portable waterproof shelter that folds flat, ideal for caretakers who move between feeding locations.",
+      "pdp": { "eyebrow": "Takes it anywhere", "lede": "Fold it flat, set it up wherever the colony needs shelter today.", "proof": "", "season": "Spring–summer" }
+    },
+    {
+      "handle": "cooling-mat-for-pet-house",
+      "titulo": "Cooling Mat for Pet House",
+      "tipo": "Pet Accessory",
+      "tags": ["cooling", "accessory"],
+      "colecao": "cooling-accessories",
+      "preco": "12.99",
+      "de": "12.99",
+      "sku": "WGS-ACC-01",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>Slides into any shelter to add extra cooling on the hottest days.</p>",
+      "seo_titulo": "Cat Cooling Mat for Outdoor Shelters — Wagsly",
+      "seo_descricao": "A cooling mat that fits inside any outdoor cat shelter for extra relief in summer heat.",
+      "pdp": { "eyebrow": "Extra relief", "lede": "Adds a cooling layer inside any shelter.", "proof": "", "season": "Year-round accessory" }
+    },
+    {
+      "handle": "elevated-outdoor-pet-water-bowl",
+      "titulo": "Elevated Outdoor Pet Water Bowl",
+      "tipo": "Pet Accessory",
+      "tags": ["water", "accessory"],
+      "colecao": "cooling-accessories",
+      "preco": "14.99",
+      "de": "14.99",
+      "sku": "WGS-ACC-02",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>Keeps water cooler and cleaner, off the ground and away from insects.</p>",
+      "seo_titulo": "Elevated Outdoor Water Bowl for Cats — Wagsly",
+      "seo_descricao": "An elevated water bowl that stays cooler and cleaner for outdoor and stray cats.",
+      "pdp": { "eyebrow": "Cooler, cleaner water", "lede": "Off the ground, away from insects, always fresh.", "proof": "", "season": "Year-round accessory" }
+    },
+    {
+      "handle": "elevated-base-for-outdoor-pet-house",
+      "titulo": "Elevated Anti-Moisture Base",
+      "tipo": "Pet Accessory",
+      "tags": ["base", "accessory"],
+      "colecao": "elevated-base",
+      "preco": "9.99",
+      "de": "9.99",
+      "sku": "WGS-ACC-03",
+      "status": "active",
+      "imagens": [],
+      "descricao_html": "<p>Raises any shelter off wet ground, preventing moisture and pests from getting in.</p>",
+      "seo_titulo": "Elevated Base for Outdoor Cat Shelters — Wagsly",
+      "seo_descricao": "Keep any outdoor cat shelter dry with this elevated anti-moisture base.",
+      "pdp": { "eyebrow": "Keeps it dry", "lede": "Raises the shelter off the ground, away from moisture.", "proof": "", "season": "Year-round accessory" }
+    }
+  ],
+  "addons": [
+    { "handle": "elevated-base-for-outdoor-pet-house", "titulo": "Elevated Anti-Moisture Base", "preco": "9.99", "de": "", "sku": "WGS-ACC-03" },
+    { "handle": "cooling-mat-for-pet-house", "titulo": "Cooling Mat for Pet House", "preco": "12.99", "de": "", "sku": "WGS-ACC-01" },
+    { "handle": "elevated-outdoor-pet-water-bowl", "titulo": "Elevated Outdoor Pet Water Bowl", "preco": "14.99", "de": "", "sku": "WGS-ACC-02" }
+  ],
+  "bump_pdp": { "handle": "elevated-base-for-outdoor-pet-house" },
+  "paginas": [
+    { "handle": "contact", "titulo": "Contact", "corpo_html": "<p>Questions about your Wagsly shelter? Reach us and we'll get back within 1 business day.</p>" },
+    { "handle": "shipping-policy", "titulo": "Shipping Policy", "corpo_html": "<p>Orders ship from our US warehouse. Standard delivery: 5-10 business days.</p>" },
+    { "handle": "refund-policy", "titulo": "Refund Policy", "corpo_html": "<p>30-day returns on unused items in original packaging.</p>" },
+    { "handle": "privacy-policy", "titulo": "Privacy Policy", "corpo_html": "<p>We only use your data to process and ship your order.</p>" },
+    { "handle": "terms-of-service", "titulo": "Terms of Service", "corpo_html": "<p>Standard terms of sale for Wagsly, operating in the United States.</p>" }
+  ],
+  "menu": [
+    { "tipo": "frontpage", "titulo": "Home" },
+    { "tipo": "collection", "titulo": "Summer Shelters", "handle": "summer-shelters" },
+    { "tipo": "collection", "titulo": "Cooling Accessories", "handle": "cooling-accessories" },
+    { "tipo": "collection", "titulo": "Elevated Base", "handle": "elevated-base" }
+  ],
+  "tema": { "settings": {} }
+}

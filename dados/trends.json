@@ -1,0 +1,1089 @@
+{
+ "modo": "keyword",
+ "termos": [
+  "outdoor cat house",
+  "feral cat shelter",
+  "winter cat shelter"
+ ],
+ "geo": "US",
+ "janela": "today 12-m",
+ "categoria": 0,
+ "canal": "busca web",
+ "coletado_em": "2026-08-18T11:40:29.750Z",
+ "termos_analisados": [
+  {
+   "termo": "outdoor cat house",
+   "direcao": "estavel",
+   "razao": 0.88,
+   "media_inicio": 56.2,
+   "media_fim": 49.5,
+   "pico": {
+    "data": "2025-11-30",
+    "valor": 100
+   },
+   "pontos": 52
+  },
+  {
+   "termo": "feral cat shelter",
+   "direcao": "em queda",
+   "razao": 0.54,
+   "media_inicio": 7.8,
+   "media_fim": 4.2,
+   "pico": {
+    "data": "2026-01-18",
+    "valor": 21
+   },
+   "pontos": 52
+  },
+  {
+   "termo": "winter cat shelter",
+   "direcao": "em queda",
+   "razao": 0.02,
+   "media_inicio": 7.3,
+   "media_fim": 0.2,
+   "pico": {
+    "data": "2026-01-18",
+    "valor": 23
+   },
+   "pontos": 52
+  }
+ ],
+ "serie_temporal": [
+  {
+   "termo": "outdoor cat house",
+   "serie": [
+    {
+     "data": "2025-08-17",
+     "valor": 31
+    },
+    {
+     "data": "2025-08-24",
+     "valor": 36
+    },
+    {
+     "data": "2025-08-31",
+     "valor": 38
+    },
+    {
+     "data": "2025-09-07",
+     "valor": 37
+    },
+    {
+     "data": "2025-09-14",
+     "valor": 34
+    },
+    {
+     "data": "2025-09-21",
+     "valor": 38
+    },
+    {
+     "data": "2025-09-28",
+     "valor": 48
+    },
+    {
+     "data": "2025-10-05",
+     "valor": 62
+    },
+    {
+     "data": "2025-10-12",
+     "valor": 64
+    },
+    {
+     "data": "2025-10-19",
+     "valor": 79
+    },
+    {
+     "data": "2025-10-26",
+     "valor": 88
+    },
+    {
+     "data": "2025-11-02",
+     "valor": 80
+    },
+    {
+     "data": "2025-11-09",
+     "valor": 96
+    },
+    {
+     "data": "2025-11-16",
+     "valor": 63
+    },
+    {
+     "data": "2025-11-23",
+     "valor": 75
+    },
+    {
+     "data": "2025-11-30",
+     "valor": 100
+    },
+    {
+     "data": "2025-12-07",
+     "valor": 73
+    },
+    {
+     "data": "2025-12-14",
+     "valor": 50
+    },
+    {
+     "data": "2025-12-21",
+     "valor": 36
+    },
+    {
+     "data": "2025-12-28",
+     "valor": 50
+    },
+    {
+     "data": "2026-01-04",
+     "valor": 31
+    },
+    {
+     "data": "2026-01-11",
+     "valor": 37
+    },
+    {
+     "data": "2026-01-18",
+     "valor": 87
+    },
+    {
+     "data": "2026-01-25",
+     "valor": 58
+    },
+    {
+     "data": "2026-02-01",
+     "valor": 28
+    },
+    {
+     "data": "2026-02-08",
+     "valor": 29
+    },
+    {
+     "data": "2026-02-15",
+     "valor": 31
+    },
+    {
+     "data": "2026-02-22",
+     "valor": 29
+    },
+    {
+     "data": "2026-03-01",
+     "valor": 25
+    },
+    {
+     "data": "2026-03-08",
+     "valor": 22
+    },
+    {
+     "data": "2026-03-15",
+     "valor": 25
+    },
+    {
+     "data": "2026-03-22",
+     "valor": 32
+    },
+    {
+     "data": "2026-03-29",
+     "valor": 65
+    },
+    {
+     "data": "2026-04-05",
+     "valor": 83
+    },
+    {
+     "data": "2026-04-12",
+     "valor": 88
+    },
+    {
+     "data": "2026-04-19",
+     "valor": 63
+    },
+    {
+     "data": "2026-04-26",
+     "valor": 53
+    },
+    {
+     "data": "2026-05-03",
+     "valor": 50
+    },
+    {
+     "data": "2026-05-10",
+     "valor": 80
+    },
+    {
+     "data": "2026-05-17",
+     "valor": 91
+    },
+    {
+     "data": "2026-05-24",
+     "valor": 62
+    },
+    {
+     "data": "2026-05-31",
+     "valor": 67
+    },
+    {
+     "data": "2026-06-07",
+     "valor": 81
+    },
+    {
+     "data": "2026-06-14",
+     "valor": 71
+    },
+    {
+     "data": "2026-06-21",
+     "valor": 67
+    },
+    {
+     "data": "2026-06-28",
+     "valor": 30
+    },
+    {
+     "data": "2026-07-05",
+     "valor": 31
+    },
+    {
+     "data": "2026-07-12",
+     "valor": 30
+    },
+    {
+     "data": "2026-07-19",
+     "valor": 30
+    },
+    {
+     "data": "2026-07-26",
+     "valor": 27
+    },
+    {
+     "data": "2026-08-02",
+     "valor": 28
+    },
+    {
+     "data": "2026-08-09",
+     "valor": 28
+    }
+   ]
+  },
+  {
+   "termo": "feral cat shelter",
+   "serie": [
+    {
+     "data": "2025-08-17",
+     "valor": 5
+    },
+    {
+     "data": "2025-08-24",
+     "valor": 4
+    },
+    {
+     "data": "2025-08-31",
+     "valor": 3
+    },
+    {
+     "data": "2025-09-07",
+     "valor": 6
+    },
+    {
+     "data": "2025-09-14",
+     "valor": 4
+    },
+    {
+     "data": "2025-09-21",
+     "valor": 6
+    },
+    {
+     "data": "2025-09-28",
+     "valor": 5
+    },
+    {
+     "data": "2025-10-05",
+     "valor": 9
+    },
+    {
+     "data": "2025-10-12",
+     "valor": 11
+    },
+    {
+     "data": "2025-10-19",
+     "valor": 8
+    },
+    {
+     "data": "2025-10-26",
+     "valor": 13
+    },
+    {
+     "data": "2025-11-02",
+     "valor": 13
+    },
+    {
+     "data": "2025-11-09",
+     "valor": 15
+    },
+    {
+     "data": "2025-11-16",
+     "valor": 11
+    },
+    {
+     "data": "2025-11-23",
+     "valor": 11
+    },
+    {
+     "data": "2025-11-30",
+     "valor": 16
+    },
+    {
+     "data": "2025-12-07",
+     "valor": 12
+    },
+    {
+     "data": "2025-12-14",
+     "valor": 9
+    },
+    {
+     "data": "2025-12-21",
+     "valor": 6
+    },
+    {
+     "data": "2025-12-28",
+     "valor": 8
+    },
+    {
+     "data": "2026-01-04",
+     "valor": 5
+    },
+    {
+     "data": "2026-01-11",
+     "valor": 5
+    },
+    {
+     "data": "2026-01-18",
+     "valor": 21
+    },
+    {
+     "data": "2026-01-25",
+     "valor": 14
+    },
+    {
+     "data": "2026-02-01",
+     "valor": 4
+    },
+    {
+     "data": "2026-02-08",
+     "valor": 4
+    },
+    {
+     "data": "2026-02-15",
+     "valor": 5
+    },
+    {
+     "data": "2026-02-22",
+     "valor": 5
+    },
+    {
+     "data": "2026-03-01",
+     "valor": 6
+    },
+    {
+     "data": "2026-03-08",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-15",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-22",
+     "valor": 4
+    },
+    {
+     "data": "2026-03-29",
+     "valor": 4
+    },
+    {
+     "data": "2026-04-05",
+     "valor": 9
+    },
+    {
+     "data": "2026-04-12",
+     "valor": 7
+    },
+    {
+     "data": "2026-04-19",
+     "valor": 6
+    },
+    {
+     "data": "2026-04-26",
+     "valor": 5
+    },
+    {
+     "data": "2026-05-03",
+     "valor": 5
+    },
+    {
+     "data": "2026-05-10",
+     "valor": 7
+    },
+    {
+     "data": "2026-05-17",
+     "valor": 7
+    },
+    {
+     "data": "2026-05-24",
+     "valor": 3
+    },
+    {
+     "data": "2026-05-31",
+     "valor": 7
+    },
+    {
+     "data": "2026-06-07",
+     "valor": 7
+    },
+    {
+     "data": "2026-06-14",
+     "valor": 4
+    },
+    {
+     "data": "2026-06-21",
+     "valor": 4
+    },
+    {
+     "data": "2026-06-28",
+     "valor": 0
+    },
+    {
+     "data": "2026-07-05",
+     "valor": 6
+    },
+    {
+     "data": "2026-07-12",
+     "valor": 4
+    },
+    {
+     "data": "2026-07-19",
+     "valor": 3
+    },
+    {
+     "data": "2026-07-26",
+     "valor": 4
+    },
+    {
+     "data": "2026-08-02",
+     "valor": 3
+    },
+    {
+     "data": "2026-08-09",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "termo": "winter cat shelter",
+   "serie": [
+    {
+     "data": "2025-08-17",
+     "valor": 3
+    },
+    {
+     "data": "2025-08-24",
+     "valor": 0
+    },
+    {
+     "data": "2025-08-31",
+     "valor": 4
+    },
+    {
+     "data": "2025-09-07",
+     "valor": 4
+    },
+    {
+     "data": "2025-09-14",
+     "valor": 4
+    },
+    {
+     "data": "2025-09-21",
+     "valor": 4
+    },
+    {
+     "data": "2025-09-28",
+     "valor": 6
+    },
+    {
+     "data": "2025-10-05",
+     "valor": 9
+    },
+    {
+     "data": "2025-10-12",
+     "valor": 8
+    },
+    {
+     "data": "2025-10-19",
+     "valor": 10
+    },
+    {
+     "data": "2025-10-26",
+     "valor": 13
+    },
+    {
+     "data": "2025-11-02",
+     "valor": 11
+    },
+    {
+     "data": "2025-11-09",
+     "valor": 19
+    },
+    {
+     "data": "2025-11-16",
+     "valor": 9
+    },
+    {
+     "data": "2025-11-23",
+     "valor": 12
+    },
+    {
+     "data": "2025-11-30",
+     "valor": 17
+    },
+    {
+     "data": "2025-12-07",
+     "valor": 13
+    },
+    {
+     "data": "2025-12-14",
+     "valor": 11
+    },
+    {
+     "data": "2025-12-21",
+     "valor": 3
+    },
+    {
+     "data": "2025-12-28",
+     "valor": 6
+    },
+    {
+     "data": "2026-01-04",
+     "valor": 0
+    },
+    {
+     "data": "2026-01-11",
+     "valor": 5
+    },
+    {
+     "data": "2026-01-18",
+     "valor": 23
+    },
+    {
+     "data": "2026-01-25",
+     "valor": 13
+    },
+    {
+     "data": "2026-02-01",
+     "valor": 5
+    },
+    {
+     "data": "2026-02-08",
+     "valor": 3
+    },
+    {
+     "data": "2026-02-15",
+     "valor": 4
+    },
+    {
+     "data": "2026-02-22",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-01",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-08",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-15",
+     "valor": 3
+    },
+    {
+     "data": "2026-03-22",
+     "valor": 0
+    },
+    {
+     "data": "2026-03-29",
+     "valor": 0
+    },
+    {
+     "data": "2026-04-05",
+     "valor": 0
+    },
+    {
+     "data": "2026-04-12",
+     "valor": 3
+    },
+    {
+     "data": "2026-04-19",
+     "valor": 0
+    },
+    {
+     "data": "2026-04-26",
+     "valor": 0
+    },
+    {
+     "data": "2026-05-03",
+     "valor": 0
+    },
+    {
+     "data": "2026-05-10",
+     "valor": 0
+    },
+    {
+     "data": "2026-05-17",
+     "valor": 0
+    },
+    {
+     "data": "2026-05-24",
+     "valor": 0
+    },
+    {
+     "data": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "data": "2026-06-07",
+     "valor": 0
+    },
+    {
+     "data": "2026-06-14",
+     "valor": 0
+    },
+    {
+     "data": "2026-06-21",
+     "valor": 0
+    },
+    {
+     "data": "2026-06-28",
+     "valor": 0
+    },
+    {
+     "data": "2026-07-05",
+     "valor": 0
+    },
+    {
+     "data": "2026-07-12",
+     "valor": 0
+    },
+    {
+     "data": "2026-07-19",
+     "valor": 0
+    },
+    {
+     "data": "2026-07-26",
+     "valor": 0
+    },
+    {
+     "data": "2026-08-02",
+     "valor": 1
+    },
+    {
+     "data": "2026-08-09",
+     "valor": 1
+    }
+   ]
+  }
+ ],
+ "relacionados": [
+  {
+   "termo": "outdoor cat house",
+   "consultas": [
+    {
+     "tipo": "top",
+     "itens": [
+      {
+       "consulta": "heated outdoor cat house",
+       "valor": 100,
+       "rotulo": "100"
+      },
+      {
+       "consulta": "large outdoor cat house",
+       "valor": 63,
+       "rotulo": "63"
+      },
+      {
+       "consulta": "insulated outdoor cat house",
+       "valor": 55,
+       "rotulo": "55"
+      },
+      {
+       "consulta": "outdoor cat shelter",
+       "valor": 52,
+       "rotulo": "52"
+      },
+      {
+       "consulta": "outdoor cat house for winter",
+       "valor": 51,
+       "rotulo": "51"
+      },
+      {
+       "consulta": "cat house indoor",
+       "valor": 49,
+       "rotulo": "49"
+      },
+      {
+       "consulta": "best outdoor cat house",
+       "valor": 48,
+       "rotulo": "48"
+      },
+      {
+       "consulta": "waterproof outdoor cat house",
+       "valor": 44,
+       "rotulo": "44"
+      },
+      {
+       "consulta": "outdoor cat house weatherproof",
+       "valor": 34,
+       "rotulo": "34"
+      },
+      {
+       "consulta": "amazon outdoor cat house",
+       "valor": 20,
+       "rotulo": "20"
+      },
+      {
+       "consulta": "outdoor cat houses",
+       "valor": 19,
+       "rotulo": "19"
+      },
+      {
+       "consulta": "warm outdoor cat house",
+       "valor": 17,
+       "rotulo": "17"
+      },
+      {
+       "consulta": "gdlf outdoor cat house",
+       "valor": 3,
+       "rotulo": "3"
+      }
+     ]
+    },
+    {
+     "tipo": "em ascensao",
+     "itens": [
+      {
+       "consulta": "gdlf outdoor cat house",
+       "valor": 250,
+       "rotulo": "+250%"
+      },
+      {
+       "consulta": "cat house indoor",
+       "valor": 120,
+       "rotulo": "+120%"
+      },
+      {
+       "consulta": "large outdoor cat house",
+       "valor": 110,
+       "rotulo": "+110%"
+      },
+      {
+       "consulta": "waterproof outdoor cat house",
+       "valor": 100,
+       "rotulo": "+100%"
+      },
+      {
+       "consulta": "outdoor cat house weatherproof",
+       "valor": 60,
+       "rotulo": "+60%"
+      },
+      {
+       "consulta": "best outdoor cat house",
+       "valor": 50,
+       "rotulo": "+50%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "termo": "feral cat shelter",
+   "consultas": [
+    {
+     "tipo": "top",
+     "itens": [
+      {
+       "consulta": "feral cat shelter for winter",
+       "valor": 100,
+       "rotulo": "100"
+      },
+      {
+       "consulta": "diy feral cat shelter",
+       "valor": 72,
+       "rotulo": "72"
+      },
+      {
+       "consulta": "how to make feral cat shelter",
+       "valor": 52,
+       "rotulo": "52"
+      },
+      {
+       "consulta": "how to make a feral cat shelter",
+       "valor": 38,
+       "rotulo": "38"
+      }
+     ]
+    },
+    {
+     "tipo": "em ascensao",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "termo": "winter cat shelter",
+   "consultas": [
+    {
+     "tipo": "top",
+     "itens": [
+      {
+       "consulta": "outdoor winter cat shelter",
+       "valor": 100,
+       "rotulo": "100"
+      },
+      {
+       "consulta": "diy winter cat shelter",
+       "valor": 36,
+       "rotulo": "36"
+      }
+     ]
+    },
+    {
+     "tipo": "em ascensao",
+     "itens": []
+    }
+   ]
+  }
+ ],
+ "interesse_por_regiao": [
+  {
+   "regiao": "Wyoming",
+   "codigo": "US-WY",
+   "valores": [
+    100,
+    0,
+    0
+   ]
+  },
+  {
+   "regiao": "West Virginia",
+   "codigo": "US-WV",
+   "valores": [
+    100,
+    0,
+    0
+   ]
+  },
+  {
+   "regiao": "Indiana",
+   "codigo": "US-IN",
+   "valores": [
+    81,
+    10,
+    9
+   ]
+  },
+  {
+   "regiao": "Tennessee",
+   "codigo": "US-TN",
+   "valores": [
+    88,
+    7,
+    5
+   ]
+  },
+  {
+   "regiao": "Kentucky",
+   "codigo": "US-KY",
+   "valores": [
+    82,
+    7,
+    11
+   ]
+  },
+  {
+   "regiao": "Ohio",
+   "codigo": "US-OH",
+   "valores": [
+    78,
+    12,
+    10
+   ]
+  },
+  {
+   "regiao": "Arkansas",
+   "codigo": "US-AR",
+   "valores": [
+    100,
+    0,
+    0
+   ]
+  },
+  {
+   "regiao": "Oklahoma",
+   "codigo": "US-OK",
+   "valores": [
+    90,
+    10,
+    0
+   ]
+  },
+  {
+   "regiao": "Iowa",
+   "codigo": "US-IA",
+   "valores": [
+    83,
+    8,
+    9
+   ]
+  },
+  {
+   "regiao": "Michigan",
+   "codigo": "US-MI",
+   "valores": [
+    80,
+    10,
+    10
+   ]
+  },
+  {
+   "regiao": "Kansas",
+   "codigo": "US-KS",
+   "valores": [
+    100,
+    0,
+    0
+   ]
+  },
+  {
+   "regiao": "Missouri",
+   "codigo": "US-MO",
+   "valores": [
+    77,
+    12,
+    11
+   ]
+  },
+  {
+   "regiao": "North Carolina",
+   "codigo": "US-NC",
+   "valores": [
+    82,
+    10,
+    8
+   ]
+  },
+  {
+   "regiao": "Oregon",
+   "codigo": "US-OR",
+   "valores": [
+    88,
+    12,
+    0
+   ]
+  },
+  {
+   "regiao": "Georgia",
+   "codigo": "US-GA",
+   "valores": [
+    85,
+    9,
+    6
+   ]
+  },
+  {
+   "regiao": "South Carolina",
+   "codigo": "US-SC",
+   "valores": [
+    86,
+    9,
+    5
+   ]
+  },
+  {
+   "regiao": "Pennsylvania",
+   "codigo": "US-PA",
+   "valores": [
+    76,
+    13,
+    11
+   ]
+  },
+  {
+   "regiao": "Wisconsin",
+   "codigo": "US-WI",
+   "valores": [
+    79,
+    11,
+    10
+   ]
+  },
+  {
+   "regiao": "Virginia",
+   "codigo": "US-VA",
+   "valores": [
+    84,
+    10,
+    6
+   ]
+  },
+  {
+   "regiao": "Alabama",
+   "codigo": "US-AL",
+   "valores": [
+    91,
+    0,
+    9
+   ]
+  },
+  {
+   "regiao": "Delaware",
+   "codigo": "US-DE",
+   "valores": [
+    72,
+    0,
+    28
+   ]
+  },
+  {
+   "regiao": "New York",
+   "codigo": "US-NY",
+   "valores": [
+    81,
+    9,
+    10
+   ]
+  },
+  {
+   "regiao": "New Jersey",
+   "codigo": "US-NJ",
+   "valores": [
+    79,
+    12,
+    9
+   ]
+  },
+  {
+   "regiao": "Nebraska",
+   "codigo": "US-NE",
+   "valores": [
+    100,
+    0,
+    0
+   ]
+  },
+  {
+   "regiao": "Utah",
+   "codigo": "US-UT",
+   "valores": [
+    80,
+    10,
+    10
+   ]
+  }
+ ]
+}

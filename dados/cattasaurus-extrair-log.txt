@@ -1,0 +1,50 @@
+Mineração — 1 tarefa(s) | pais=US | status=active | midia=all | max=50/tarefa
+Fonte: Biblioteca pública (o MCP não entrega copy, criativo nem landing page)
+
+== busca: Cattasaurus
+     50 anúncios
+
+=== RESULTADO ===
+anúncios únicos: 50   |   marcas: 3
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\mineracao-2026-08-18-12-04.json
+
+=== ESCALA (tempo no ar · variações · nº de anúncios) ===
+ ord  dias  var  ads  sust  marca / domínio
+   1   119   53   44   SIM  Cattasaurus Peekaboo Cat Cave  → cattasaurus.com
+   2   116    3    3   SIM  Cat Wellness Journal  → cattasaurus.com
+   3   102    3    3   SIM  Margaret Ellison  → cattasaurus.com
+sust = passou de 60 dias ininterruptos no ar (o anúncio já se pagou)
+
+=== COBERTURA DOS CAMPOS ===
+  50/50  adArchiveId
+  50/50  adLibraryUrl
+  50/50  pageId
+  50/50  pageName
+  50/50  pageUrl
+  50/50  pageProfilePictureUrl
+  50/50  pageCategories
+  50/50  pageLikeCount
+  50/50  isActive
+  50/50  startDate
+  50/50  endDate
+  50/50  platforms
+  50/50  bodyText
+  37/50  title
+  50/50  ctaText
+  50/50  ctaType
+  50/50  linkUrl
+  50/50  linkDomain
+  50/50  linkCaption
+  26/50  linkDescription
+  50/50  displayFormat
+  26/50  imageUrls
+  24/50  videoUrls
+  24/50  videoPreviewUrls
+  50/50  categories
+  50/50  containsAiMedia
+   0/50  impressions
+   0/50  spend
+   0/50  currency
+  50/50  gatedType
+  45/50  collationCount
+   0/50  cardsCount

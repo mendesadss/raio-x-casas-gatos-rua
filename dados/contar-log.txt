@@ -1,0 +1,20 @@
+Contagem — 5 termo(s) × 2 país(es)
+Escopo: país a país, somente status "active"
+Fonte: Biblioteca pública (raspagem)
+(o MCP não filtra por país; para recorte de país a raspagem é a única fonte válida)
+
+        520  US  "outdoor cat house"
+         71  GB  "outdoor cat house"
+        110  US  "feral cat shelter"
+         43  GB  "feral cat shelter"
+       2200  US  "stray cat shelter"
+       1200  GB  "stray cat shelter"
+         24  US  "winter cat house outdoor"
+          4  GB  "winter cat house outdoor"
+         53  US  "waterproof cat shelter"
+         14  GB  "waterproof cat shelter"
+
+Escopo: país a país, somente status "active"
+Fonte usada: Biblioteca pública (raspagem)
+arquivo: C:\Users\nican\OneDrive\Documentos\MENDES\Mendes OS\global-brand\Pesquisa Mentorados\Wagsly - Raio-X - Casinhas para Gatos de Rua\dados\contagem-2026-08-18.json
+Lembrete: não compare estes números com os de outro escopo.

@@ -1,0 +1,23 @@
+{
+ "clawsable.com": {
+  "anuncia": true,
+  "contagem": 35,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=clawsable.com"
+ },
+ "cattasaurus.com": {
+  "anuncia": true,
+  "contagem": 300,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=cattasaurus.com"
+ },
+ "wagsly.uk": {
+  "anuncia": true,
+  "contagem": 2,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=wagsly.uk"
+ }
+}
